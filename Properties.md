@@ -8,6 +8,7 @@
 
 # Map Properties
     unity:scale              The `pixels per unit` value in unity
-    unity:resource           Allow ability to instantiate prefab via script in your Unity game. 
+    unity:resource           Allow ability to instantiate prefab via script in your Unity game by placing the exported map in a Resources folder.
+    unity:resourcePath       Any additional path between `Resources` and your map. E.g., 'maps' becomes 'Resources\maps\foo.prefab'
 
 # Tile Properties
